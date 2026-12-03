@@ -1,0 +1,48 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\zatikg\stda_gazatik\stage_one\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\Users\zatikg\stda_gazatik\stage_one
+collecting ... collected 40 items
+
+tests/test_quiz.py::test_quiz_has_at_least_five_questions PASSED         [  2%]
+tests/test_quiz.py::test_every_built_in_question_has_four_labeled_choices_and_one_correct_label[Which Python keyword defines a function?] PASSED [  5%]
+tests/test_quiz.py::test_every_built_in_question_has_four_labeled_choices_and_one_correct_label[Which data type stores key-value pairs in Python?] PASSED [  7%]
+tests/test_quiz.py::test_every_built_in_question_has_four_labeled_choices_and_one_correct_label[Which operator checks whether two values are equal?] PASSED [ 10%]
+tests/test_quiz.py::test_every_built_in_question_has_four_labeled_choices_and_one_correct_label[Which list method adds an item to the end of a list?] PASSED [ 12%]
+tests/test_quiz.py::test_every_built_in_question_has_four_labeled_choices_and_one_correct_label[What does len('quiz') return?] PASSED [ 15%]
+tests/test_quiz.py::test_valid_question_is_accepted PASSED               [ 17%]
+tests/test_quiz.py::test_invalid_question_is_rejected[blank text] PASSED [ 20%]
+tests/test_quiz.py::test_invalid_question_is_rejected[three options] PASSED [ 22%]
+tests/test_quiz.py::test_invalid_question_is_rejected[wrong label] PASSED [ 25%]
+tests/test_quiz.py::test_invalid_question_is_rejected[empty choice] PASSED [ 27%]
+tests/test_quiz.py::test_invalid_question_is_rejected[unknown answer] PASSED [ 30%]
+tests/test_quiz.py::test_invalid_question_is_rejected[lowercase answer] PASSED [ 32%]
+tests/test_quiz.py::test_normalize_answer_accepts_labels_case_and_whitespace_insensitively[A-A] PASSED [ 35%]
+tests/test_quiz.py::test_normalize_answer_accepts_labels_case_and_whitespace_insensitively[b-B] PASSED [ 37%]
+tests/test_quiz.py::test_normalize_answer_accepts_labels_case_and_whitespace_insensitively[ c -C] PASSED [ 40%]
+tests/test_quiz.py::test_normalize_answer_accepts_labels_case_and_whitespace_insensitively[\td\n-D] PASSED [ 42%]
+tests/test_quiz.py::test_normalize_answer_rejects_blank_or_invalid_labels[] PASSED [ 45%]
+tests/test_quiz.py::test_normalize_answer_rejects_blank_or_invalid_labels[   ] PASSED [ 47%]
+tests/test_quiz.py::test_normalize_answer_rejects_blank_or_invalid_labels[E] PASSED [ 50%]
+tests/test_quiz.py::test_normalize_answer_rejects_blank_or_invalid_labels[x] PASSED [ 52%]
+tests/test_quiz.py::test_normalize_answer_rejects_blank_or_invalid_labels[AB] PASSED [ 55%]
+tests/test_quiz.py::test_normalize_answer_rejects_blank_or_invalid_labels[1] PASSED [ 57%]
+tests/test_quiz.py::test_normalize_answer_rejects_blank_or_invalid_labels[B)] PASSED [ 60%]
+tests/test_quiz.py::test_correct_answer_ignores_case_and_surrounding_spaces[A-A] PASSED [ 62%]
+tests/test_quiz.py::test_correct_answer_ignores_case_and_surrounding_spaces[a-A] PASSED [ 65%]
+tests/test_quiz.py::test_correct_answer_ignores_case_and_surrounding_spaces[ b -B] PASSED [ 67%]
+tests/test_quiz.py::test_correct_answer_ignores_case_and_surrounding_spaces[  d-D] PASSED [ 70%]
+tests/test_quiz.py::test_different_label_is_incorrect[A] PASSED          [ 72%]
+tests/test_quiz.py::test_different_label_is_incorrect[c] PASSED          [ 75%]
+tests/test_quiz.py::test_different_label_is_incorrect[D] PASSED          [ 77%]
+tests/test_quiz.py::test_empty_or_invalid_answer_is_incorrect[] PASSED   [ 80%]
+tests/test_quiz.py::test_empty_or_invalid_answer_is_incorrect[ ] PASSED  [ 82%]
+tests/test_quiz.py::test_empty_or_invalid_answer_is_incorrect[E] PASSED  [ 85%]
+tests/test_quiz.py::test_empty_or_invalid_answer_is_incorrect[BB] PASSED [ 87%]
+tests/test_quiz.py::test_empty_or_invalid_answer_is_incorrect[b b] PASSED [ 90%]
+tests/test_quiz.py::test_calculate_score_returns_correct_and_total_counts PASSED [ 92%]
+tests/test_quiz.py::test_calculate_score_handles_no_questions PASSED     [ 95%]
+tests/test_quiz.py::test_play_quiz_shows_choices_gives_feedback_and_asks_once_per_question PASSED [ 97%]
+tests/test_quiz.py::test_play_quiz_presents_each_question_once_in_order_and_scores_it PASSED [100%]
+
+============================= 40 passed in 0.12s ==============================
