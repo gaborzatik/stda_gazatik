@@ -1,0 +1,60 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\zatikg\stda_gazatik\stage_two\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\Users\zatikg\stda_gazatik\stage_two
+collecting ... collected 40 items
+
+tests/test_game.py::PlayQuizTest::test_each_question_is_presented_once_in_order_with_its_choices PASSED [  2%]
+tests/test_game.py::PlayQuizTest::test_feedback_follows_each_answer PASSED [  5%]
+tests/test_game.py::PlayQuizTest::test_final_result_shows_correct_count_and_weighted_score PASSED [  7%]
+tests/test_game.py::PlayQuizTest::test_invalid_or_empty_selection_is_incorrect_and_not_asked_again PASSED [ 10%]
+tests/test_game.py::PlayQuizTest::test_perfect_game PASSED               [ 12%]
+tests/test_game.py::FileBackedGameTest::test_default_question_file_is_the_shared_course_file PASSED [ 15%]
+tests/test_game.py::FileBackedGameTest::test_main_loads_questions_from_the_given_file_and_plays_them PASSED [ 17%]
+tests/test_game.py::FileBackedGameTest::test_main_reports_an_unreadable_file_without_starting_the_game PASSED [ 20%]
+tests/test_game.py::FileBackedGameTest::test_main_reports_invalid_question_data PASSED [ 22%]
+tests/test_game.py::FileBackedGameTest::test_main_uses_terminal_input_and_output_by_default PASSED [ 25%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_accepts_a_string_path PASSED [ 27%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_keeps_options_in_a_to_d_order_even_if_the_file_lists_them_differently PASSED [ 30%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_loads_every_question_with_text_options_answer_and_difficulty PASSED [ 32%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_directory_instead_of_file_reports_a_clear_error PASSED [ 35%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_malformed_json_reports_a_clear_error PASSED [ 37%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_missing_file_reports_a_clear_error PASSED [ 40%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_empty_question_list_is_rejected PASSED [ 42%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_fewer_than_five_questions_is_rejected PASSED [ 45%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_questions_must_be_a_list PASSED [ 47%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_top_level_must_be_an_object_with_questions PASSED [ 50%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_blank_or_non_text_question_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_blank_or_non_text_question_is_rejected PASSED [ 52%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_correct_answer_must_be_one_of_the_labels 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_correct_answer_must_be_one_of_the_labels PASSED [ 55%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_incorrect_number_of_options_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_incorrect_number_of_options_is_rejected PASSED [ 57%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_missing_fields_are_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_missing_fields_are_rejected PASSED [ 60%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_option_text_must_not_be_blank 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_option_text_must_not_be_blank PASSED [ 62%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_an_object PASSED [ 65%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_labeled_a_to_d 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_labeled_a_to_d PASSED [ 67%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_question_must_be_an_object PASSED [ 70%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_unsupported_difficulty_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_unsupported_difficulty_is_rejected PASSED [ 72%]
+tests/test_quiz.py::PresentChoicesTest::test_answer_is_correct_only_when_it_matches_the_correct_answer_field 
+tests/test_quiz.py::PresentChoicesTest::test_answer_is_correct_only_when_it_matches_the_correct_answer_field PASSED [ 75%]
+tests/test_quiz.py::PresentChoicesTest::test_blank_or_unknown_labels_are_not_valid_selections 
+tests/test_quiz.py::PresentChoicesTest::test_blank_or_unknown_labels_are_not_valid_selections PASSED [ 77%]
+tests/test_quiz.py::PresentChoicesTest::test_labels_are_normalized_ignoring_case_and_surrounding_whitespace 
+tests/test_quiz.py::PresentChoicesTest::test_labels_are_normalized_ignoring_case_and_surrounding_whitespace PASSED [ 80%]
+tests/test_quiz.py::PresentChoicesTest::test_question_is_shown_with_all_four_labeled_options PASSED [ 82%]
+tests/test_quiz.py::WeightedScoreTest::test_all_correct_answers_earn_the_maximum PASSED [ 85%]
+tests/test_quiz.py::WeightedScoreTest::test_all_incorrect_answers_earn_zero_of_the_maximum PASSED [ 87%]
+tests/test_quiz.py::WeightedScoreTest::test_correct_answers_earn_their_weight_and_incorrect_answers_earn_nothing PASSED [ 90%]
+tests/test_quiz.py::WeightedScoreTest::test_difficulty_weights 
+tests/test_quiz.py::WeightedScoreTest::test_difficulty_weights PASSED    [ 92%]
+tests/test_quiz.py::WeightedScoreTest::test_percentage_is_rounded_to_the_nearest_whole_number 
+tests/test_quiz.py::WeightedScoreTest::test_percentage_is_rounded_to_the_nearest_whole_number PASSED [ 95%]
+tests/test_quiz.py::WeightedScoreTest::test_percentage_of_an_empty_quiz_is_zero PASSED [ 97%]
+tests/test_quiz.py::WeightedScoreTest::test_results_must_match_the_questions PASSED [100%]
+
+=================== 40 passed, 54 subtests passed in 0.28s ====================

@@ -1,0 +1,45 @@
+test_default_question_file_is_the_shared_course_file (tests.test_game.FileBackedGameTest.test_default_question_file_is_the_shared_course_file) ... ok
+test_main_loads_questions_from_the_given_file_and_plays_them (tests.test_game.FileBackedGameTest.test_main_loads_questions_from_the_given_file_and_plays_them) ... ok
+test_main_reports_an_unreadable_file_without_starting_the_game (tests.test_game.FileBackedGameTest.test_main_reports_an_unreadable_file_without_starting_the_game) ... ok
+test_main_reports_invalid_question_data (tests.test_game.FileBackedGameTest.test_main_reports_invalid_question_data) ... ok
+test_main_uses_terminal_input_and_output_by_default (tests.test_game.FileBackedGameTest.test_main_uses_terminal_input_and_output_by_default) ... ok
+test_each_question_is_presented_once_in_order_with_its_choices (tests.test_game.PlayQuizTest.test_each_question_is_presented_once_in_order_with_its_choices) ... ok
+test_feedback_follows_each_answer (tests.test_game.PlayQuizTest.test_feedback_follows_each_answer) ... ok
+test_final_result_shows_correct_count_and_weighted_score (tests.test_game.PlayQuizTest.test_final_result_shows_correct_count_and_weighted_score) ... ok
+test_invalid_or_empty_selection_is_incorrect_and_not_asked_again (tests.test_game.PlayQuizTest.test_invalid_or_empty_selection_is_incorrect_and_not_asked_again) ... ok
+test_perfect_game (tests.test_game.PlayQuizTest.test_perfect_game) ... ok
+test_accepts_a_string_path (tests.test_question_loader.LoadValidQuestionsTest.test_accepts_a_string_path) ... ok
+test_keeps_options_in_a_to_d_order_even_if_the_file_lists_them_differently (tests.test_question_loader.LoadValidQuestionsTest.test_keeps_options_in_a_to_d_order_even_if_the_file_lists_them_differently) ... ok
+test_loads_every_question_with_text_options_answer_and_difficulty (tests.test_question_loader.LoadValidQuestionsTest.test_loads_every_question_with_text_options_answer_and_difficulty) ... ok
+test_empty_question_list_is_rejected (tests.test_question_loader.RejectInvalidQuizStructureTest.test_empty_question_list_is_rejected) ... ok
+test_fewer_than_five_questions_is_rejected (tests.test_question_loader.RejectInvalidQuizStructureTest.test_fewer_than_five_questions_is_rejected) ... ok
+test_questions_must_be_a_list (tests.test_question_loader.RejectInvalidQuizStructureTest.test_questions_must_be_a_list) ... ok
+test_top_level_must_be_an_object_with_questions (tests.test_question_loader.RejectInvalidQuizStructureTest.test_top_level_must_be_an_object_with_questions) ... ok
+test_blank_or_non_text_question_is_rejected (tests.test_question_loader.RejectMalformedQuestionTest.test_blank_or_non_text_question_is_rejected) ... ok
+test_correct_answer_must_be_one_of_the_labels (tests.test_question_loader.RejectMalformedQuestionTest.test_correct_answer_must_be_one_of_the_labels) ... ok
+test_incorrect_number_of_options_is_rejected (tests.test_question_loader.RejectMalformedQuestionTest.test_incorrect_number_of_options_is_rejected) ... ok
+test_missing_fields_are_rejected (tests.test_question_loader.RejectMalformedQuestionTest.test_missing_fields_are_rejected) ... ok
+test_option_text_must_not_be_blank (tests.test_question_loader.RejectMalformedQuestionTest.test_option_text_must_not_be_blank) ... ok
+test_options_must_be_an_object (tests.test_question_loader.RejectMalformedQuestionTest.test_options_must_be_an_object) ... ok
+test_options_must_be_labeled_a_to_d (tests.test_question_loader.RejectMalformedQuestionTest.test_options_must_be_labeled_a_to_d) ... ok
+test_question_must_be_an_object (tests.test_question_loader.RejectMalformedQuestionTest.test_question_must_be_an_object) ... ok
+test_unsupported_difficulty_is_rejected (tests.test_question_loader.RejectMalformedQuestionTest.test_unsupported_difficulty_is_rejected) ... ok
+test_directory_instead_of_file_reports_a_clear_error (tests.test_question_loader.RejectUnreadableFileTest.test_directory_instead_of_file_reports_a_clear_error) ... ok
+test_malformed_json_reports_a_clear_error (tests.test_question_loader.RejectUnreadableFileTest.test_malformed_json_reports_a_clear_error) ... ok
+test_missing_file_reports_a_clear_error (tests.test_question_loader.RejectUnreadableFileTest.test_missing_file_reports_a_clear_error) ... ok
+test_answer_is_correct_only_when_it_matches_the_correct_answer_field (tests.test_quiz.PresentChoicesTest.test_answer_is_correct_only_when_it_matches_the_correct_answer_field) ... ok
+test_blank_or_unknown_labels_are_not_valid_selections (tests.test_quiz.PresentChoicesTest.test_blank_or_unknown_labels_are_not_valid_selections) ... ok
+test_labels_are_normalized_ignoring_case_and_surrounding_whitespace (tests.test_quiz.PresentChoicesTest.test_labels_are_normalized_ignoring_case_and_surrounding_whitespace) ... ok
+test_question_is_shown_with_all_four_labeled_options (tests.test_quiz.PresentChoicesTest.test_question_is_shown_with_all_four_labeled_options) ... ok
+test_all_correct_answers_earn_the_maximum (tests.test_quiz.WeightedScoreTest.test_all_correct_answers_earn_the_maximum) ... ok
+test_all_incorrect_answers_earn_zero_of_the_maximum (tests.test_quiz.WeightedScoreTest.test_all_incorrect_answers_earn_zero_of_the_maximum) ... ok
+test_correct_answers_earn_their_weight_and_incorrect_answers_earn_nothing (tests.test_quiz.WeightedScoreTest.test_correct_answers_earn_their_weight_and_incorrect_answers_earn_nothing) ... ok
+test_difficulty_weights (tests.test_quiz.WeightedScoreTest.test_difficulty_weights) ... ok
+test_percentage_is_rounded_to_the_nearest_whole_number (tests.test_quiz.WeightedScoreTest.test_percentage_is_rounded_to_the_nearest_whole_number) ... ok
+test_percentage_of_an_empty_quiz_is_zero (tests.test_quiz.WeightedScoreTest.test_percentage_of_an_empty_quiz_is_zero) ... ok
+test_results_must_match_the_questions (tests.test_quiz.WeightedScoreTest.test_results_must_match_the_questions) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.130s
+
+OK

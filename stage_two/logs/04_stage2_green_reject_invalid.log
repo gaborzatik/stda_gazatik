@@ -1,0 +1,34 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\zatikg\stda_gazatik\stage_two\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\Users\zatikg\stda_gazatik\stage_two
+collecting ... collected 19 items
+
+tests/test_question_loader.py::LoadValidQuestionsTest::test_accepts_a_string_path PASSED [  5%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_keeps_options_in_a_to_d_order_even_if_the_file_lists_them_differently PASSED [ 10%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_loads_every_question_with_text_options_answer_and_difficulty PASSED [ 15%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_directory_instead_of_file_reports_a_clear_error PASSED [ 21%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_malformed_json_reports_a_clear_error PASSED [ 26%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_missing_file_reports_a_clear_error PASSED [ 31%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_empty_question_list_is_rejected PASSED [ 36%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_fewer_than_five_questions_is_rejected PASSED [ 42%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_questions_must_be_a_list PASSED [ 47%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_top_level_must_be_an_object_with_questions PASSED [ 52%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_blank_or_non_text_question_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_blank_or_non_text_question_is_rejected PASSED [ 57%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_correct_answer_must_be_one_of_the_labels 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_correct_answer_must_be_one_of_the_labels PASSED [ 63%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_incorrect_number_of_options_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_incorrect_number_of_options_is_rejected PASSED [ 68%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_missing_fields_are_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_missing_fields_are_rejected PASSED [ 73%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_option_text_must_not_be_blank 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_option_text_must_not_be_blank PASSED [ 78%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_an_object PASSED [ 84%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_labeled_a_to_d 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_labeled_a_to_d PASSED [ 89%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_question_must_be_an_object PASSED [ 94%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_unsupported_difficulty_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_unsupported_difficulty_is_rejected PASSED [100%]
+
+=================== 19 passed, 27 subtests passed in 0.38s ====================
