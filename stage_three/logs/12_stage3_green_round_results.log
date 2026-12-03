@@ -1,0 +1,72 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\zatikg\stda_gazatik\stage_three\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\Users\zatikg\stda_gazatik\stage_three
+collecting ... collected 55 items
+
+tests/test_adaptive.py::AverageAndFastAnswersTest::test_answer_equal_to_the_average_is_not_faster_than_average PASSED [  1%]
+tests/test_adaptive.py::AverageAndFastAnswersTest::test_average_includes_correct_incorrect_and_invalid_answers PASSED [  3%]
+tests/test_adaptive.py::AverageAndFastAnswersTest::test_average_of_an_empty_round_is_zero PASSED [  5%]
+tests/test_adaptive.py::AverageAndFastAnswersTest::test_fast_answers_are_listed_fastest_first PASSED [  7%]
+tests/test_adaptive.py::AverageAndFastAnswersTest::test_only_correct_answers_strictly_faster_than_average_are_fast PASSED [  9%]
+tests/test_adaptive.py::QuestionPoolTest::test_eligible_questions_are_left_out_when_at_least_five_others_remain PASSED [ 10%]
+tests/test_adaptive.py::QuestionPoolTest::test_minimum_pool_size_is_five PASSED [ 12%]
+tests/test_adaptive.py::QuestionPoolTest::test_next_pool_does_not_modify_the_current_pool PASSED [ 14%]
+tests/test_adaptive.py::QuestionPoolTest::test_only_as_many_questions_are_removed_as_keep_five_in_the_pool PASSED [ 16%]
+tests/test_adaptive.py::QuestionPoolTest::test_pool_of_five_keeps_every_question PASSED [ 18%]
+tests/test_adaptive.py::QuestionPoolTest::test_questions_without_fast_correct_answers_stay PASSED [ 20%]
+tests/test_adaptive.py::QuestionPoolTest::test_removal_that_leaves_exactly_five_questions_is_allowed PASSED [ 21%]
+tests/test_adaptive.py::QuestionPoolTest::test_retired_questions_do_not_return_in_later_rounds PASSED [ 23%]
+tests/test_adaptive.py::DynamicWeightsTest::test_answer_taking_at_least_ten_seconds_increases_the_weight_by_one PASSED [ 25%]
+tests/test_adaptive.py::DynamicWeightsTest::test_constants PASSED        [ 27%]
+tests/test_adaptive.py::DynamicWeightsTest::test_correct_answer_under_ten_seconds_keeps_the_difficulty_weight PASSED [ 29%]
+tests/test_adaptive.py::DynamicWeightsTest::test_first_round_uses_the_difficulty_weights PASSED [ 30%]
+tests/test_adaptive.py::DynamicWeightsTest::test_missed_and_slow_answer_increases_the_weight_only_once PASSED [ 32%]
+tests/test_adaptive.py::DynamicWeightsTest::test_missed_question_weight_increases_by_one PASSED [ 34%]
+tests/test_adaptive.py::DynamicWeightsTest::test_weight_depends_only_on_the_previous_round PASSED [ 36%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_accepts_a_string_path PASSED [ 38%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_keeps_options_in_a_to_d_order_even_if_the_file_lists_them_differently PASSED [ 40%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_loads_every_question_with_text_options_answer_and_difficulty PASSED [ 41%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_directory_instead_of_file_reports_a_clear_error PASSED [ 43%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_malformed_json_reports_a_clear_error PASSED [ 45%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_missing_file_reports_a_clear_error PASSED [ 47%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_empty_question_list_is_rejected PASSED [ 49%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_fewer_than_five_questions_is_rejected PASSED [ 50%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_questions_must_be_a_list PASSED [ 52%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_top_level_must_be_an_object_with_questions PASSED [ 54%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_blank_or_non_text_question_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_blank_or_non_text_question_is_rejected PASSED [ 56%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_correct_answer_must_be_one_of_the_labels 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_correct_answer_must_be_one_of_the_labels PASSED [ 58%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_incorrect_number_of_options_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_incorrect_number_of_options_is_rejected PASSED [ 60%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_missing_fields_are_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_missing_fields_are_rejected PASSED [ 61%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_option_text_must_not_be_blank 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_option_text_must_not_be_blank PASSED [ 63%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_an_object PASSED [ 65%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_labeled_a_to_d 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_labeled_a_to_d PASSED [ 67%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_question_must_be_an_object PASSED [ 69%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_unsupported_difficulty_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_unsupported_difficulty_is_rejected PASSED [ 70%]
+tests/test_round.py::QuestionOrderTest::test_default_shuffle_is_random PASSED [ 72%]
+tests/test_round.py::QuestionOrderTest::test_random_shuffle_is_a_permutation_of_the_pool PASSED [ 74%]
+tests/test_round.py::QuestionOrderTest::test_round_contains_every_available_question_once_in_shuffled_order PASSED [ 76%]
+tests/test_round.py::QuestionOrderTest::test_shuffling_a_round_does_not_change_the_pool PASSED [ 78%]
+tests/test_round.py::ResponseTimingTest::test_gives_feedback_after_the_answer PASSED [ 80%]
+tests/test_round.py::ResponseTimingTest::test_question_is_asked_only_once PASSED [ 81%]
+tests/test_round.py::ResponseTimingTest::test_records_elapsed_seconds_for_a_correct_answer PASSED [ 83%]
+tests/test_round.py::ResponseTimingTest::test_records_elapsed_time_for_incorrect_and_invalid_selections 
+tests/test_round.py::ResponseTimingTest::test_records_elapsed_time_for_incorrect_and_invalid_selections PASSED [ 85%]
+tests/test_round.py::ResponseTimingTest::test_timer_starts_after_the_choices_are_shown_and_stops_after_the_answer PASSED [ 87%]
+tests/test_round_results.py::PercentageTest::test_percentage_is_rounded_to_the_nearest_whole_number 
+tests/test_round_results.py::PercentageTest::test_percentage_is_rounded_to_the_nearest_whole_number PASSED [ 89%]
+tests/test_round_results.py::SummarizeRoundTest::test_scores_use_the_weights_of_the_round PASSED [ 90%]
+tests/test_round_results.py::PlayRoundTest::test_asks_each_pool_question_once_in_shuffled_order PASSED [ 92%]
+tests/test_round_results.py::PlayRoundTest::test_displays_the_round_results PASSED [ 94%]
+tests/test_round_results.py::PlayRoundTest::test_only_questions_in_the_pool_are_asked PASSED [ 96%]
+tests/test_round_results.py::PlayRoundTest::test_records_time_correctness_and_weight_of_each_question PASSED [ 98%]
+tests/test_round_results.py::PlayRoundTest::test_round_result_type PASSED [100%]
+
+=================== 55 passed, 35 subtests passed in 0.30s ====================

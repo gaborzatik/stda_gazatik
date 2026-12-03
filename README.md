@@ -17,7 +17,7 @@ A feladat leírása: [QUIZ_PROJECT.md](QUIZ_PROJECT.md).
 | --- | --- | --- | --- |
 | Stage 1 – alap kvíz | [stage_one/](stage_one/) | kész, 40 teszt zöld | [stage_one/logs/](stage_one/logs/) |
 | Stage 2 – kérdések JSON-fájlból, súlyozott pontszám | [stage_two/](stage_two/) | kész, 40 teszt (+54 subtest) zöld | [stage_two/logs/](stage_two/logs/) |
-| Stage 3 | [stage_three/](stage_three/) | nincs elkészítve | – |
+| Stage 3 – körök, keverés, időmérés, adaptív súlyok | [stage_three/](stage_three/) | kész, 67 teszt (+43 subtest) zöld | [stage_three/logs/](stage_three/logs/) |
 
 A naplók sorszámozva, időrendben követik a red–green–refactor ciklust
 (`*_red_*` = a teszt a várt okból bukik, `*_green_*` = az implementáció után átmegy,
@@ -43,6 +43,24 @@ A naplók sorszámozva, időrendben követik a red–green–refactor ciklust
   [test_quiz.py](stage_two/tests/test_quiz.py), [test_game.py](stage_two/tests/test_game.py).
   A tesztek `unittest.TestCase` alapúak, így `pytest`-tel és `python -m unittest -v`-vel is futnak.
 
+### Stage 3
+
+- [stage_three/question_loader.py](stage_three/question_loader.py): a Stage 2 betöltő változatlanul (a tesztjeivel együtt).
+- [stage_three/quiz.py](stage_three/quiz.py): a kérdéseket a betöltött listabeli indexük azonosítja.
+  - `shuffled_round`: minden kör elején megkeveri a kérdéskészletet;
+  - `ask_question`: méri a válaszidőt a kérdés és a lehetőségek kiírásától a válasz beküldéséig;
+  - `average_response_time`, `fast_correct_answers`: a kör átlagideje (minden válasszal), illetve
+    a helyes és az átlagnál *szigorúan* gyorsabb válaszok;
+  - `next_pool`: a gyors, helyes kérdéseket (a leggyorsabbal kezdve) csak addig hagyja ki, amíg legalább
+    5 kérdés marad; a kihagyott kérdések nem térnek vissza;
+  - `first_round_weights`, `next_weights`: első körben a nehézségi súly, utána +1, ha az előző körben
+    rossz volt a válasz vagy legalább 10 másodpercig tartott (mindkettő esetén is csak +1);
+  - `play_round`, `summarize_round`: a kör eredménye az adott kör súlyaival (helyes válaszok száma,
+    súlyozott pontszám, százalék, átlagidő);
+  - `ask_play_again`, `play_game`, `main`: újrajátszás (y/n), fájlból indított játék.
+- Tesztek: [tests/](stage_three/tests/). Az időmérés valódi várakozás nélkül, cserélhető órával (`clock`)
+  tesztelt, a keverés cserélhető `shuffle` függvénnyel.
+
 ## Futtatás
 
 Linux/macOS (a sablon szkriptjeivel), az adott stage mappájában:
@@ -59,5 +77,5 @@ Windows (PowerShell), az adott stage mappájában:
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 .venv\Scripts\python -m pytest -v tests
-.venv\Scripts\python quiz.py                    # Stage 2: opcionálisan: quiz.py <kérdésfájl.json>
+.venv\Scripts\python quiz.py                    # Stage 2 és 3: opcionálisan: quiz.py <kérdésfájl.json>
 ```

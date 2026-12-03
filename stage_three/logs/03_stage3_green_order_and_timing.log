@@ -1,0 +1,44 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\zatikg\stda_gazatik\stage_three\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\Users\zatikg\stda_gazatik\stage_three
+collecting ... collected 28 items
+
+tests/test_question_loader.py::LoadValidQuestionsTest::test_accepts_a_string_path PASSED [  3%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_keeps_options_in_a_to_d_order_even_if_the_file_lists_them_differently PASSED [  7%]
+tests/test_question_loader.py::LoadValidQuestionsTest::test_loads_every_question_with_text_options_answer_and_difficulty PASSED [ 10%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_directory_instead_of_file_reports_a_clear_error PASSED [ 14%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_malformed_json_reports_a_clear_error PASSED [ 17%]
+tests/test_question_loader.py::RejectUnreadableFileTest::test_missing_file_reports_a_clear_error PASSED [ 21%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_empty_question_list_is_rejected PASSED [ 25%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_fewer_than_five_questions_is_rejected PASSED [ 28%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_questions_must_be_a_list PASSED [ 32%]
+tests/test_question_loader.py::RejectInvalidQuizStructureTest::test_top_level_must_be_an_object_with_questions PASSED [ 35%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_blank_or_non_text_question_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_blank_or_non_text_question_is_rejected PASSED [ 39%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_correct_answer_must_be_one_of_the_labels 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_correct_answer_must_be_one_of_the_labels PASSED [ 42%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_incorrect_number_of_options_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_incorrect_number_of_options_is_rejected PASSED [ 46%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_missing_fields_are_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_missing_fields_are_rejected PASSED [ 50%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_option_text_must_not_be_blank 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_option_text_must_not_be_blank PASSED [ 53%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_an_object PASSED [ 57%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_labeled_a_to_d 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_options_must_be_labeled_a_to_d PASSED [ 60%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_question_must_be_an_object PASSED [ 64%]
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_unsupported_difficulty_is_rejected 
+tests/test_question_loader.py::RejectMalformedQuestionTest::test_unsupported_difficulty_is_rejected PASSED [ 67%]
+tests/test_round.py::QuestionOrderTest::test_default_shuffle_is_random PASSED [ 71%]
+tests/test_round.py::QuestionOrderTest::test_random_shuffle_is_a_permutation_of_the_pool PASSED [ 75%]
+tests/test_round.py::QuestionOrderTest::test_round_contains_every_available_question_once_in_shuffled_order PASSED [ 78%]
+tests/test_round.py::QuestionOrderTest::test_shuffling_a_round_does_not_change_the_pool PASSED [ 82%]
+tests/test_round.py::ResponseTimingTest::test_gives_feedback_after_the_answer PASSED [ 85%]
+tests/test_round.py::ResponseTimingTest::test_question_is_asked_only_once PASSED [ 89%]
+tests/test_round.py::ResponseTimingTest::test_records_elapsed_seconds_for_a_correct_answer PASSED [ 92%]
+tests/test_round.py::ResponseTimingTest::test_records_elapsed_time_for_incorrect_and_invalid_selections 
+tests/test_round.py::ResponseTimingTest::test_records_elapsed_time_for_incorrect_and_invalid_selections PASSED [ 96%]
+tests/test_round.py::ResponseTimingTest::test_timer_starts_after_the_choices_are_shown_and_stops_after_the_answer PASSED [100%]
+
+=================== 28 passed, 30 subtests passed in 0.22s ====================

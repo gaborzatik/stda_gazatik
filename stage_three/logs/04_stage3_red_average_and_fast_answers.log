@@ -1,0 +1,21 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\zatikg\stda_gazatik\stage_three\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\Users\zatikg\stda_gazatik\stage_three
+collecting ... collected 28 items / 1 error
+
+=================================== ERRORS ====================================
+___________________ ERROR collecting tests/test_adaptive.py ___________________
+ImportError while importing test module 'c:\Users\zatikg\stda_gazatik\stage_three\tests\test_adaptive.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\AppData\Local\Programs\Python\Python312\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_adaptive.py:3: in <module>
+    from quiz import AnswerRecord, average_response_time, fast_correct_answers
+E   ImportError: cannot import name 'average_response_time' from 'quiz' (c:\Users\zatikg\stda_gazatik\stage_three\quiz.py)
+=========================== short test summary info ===========================
+ERROR tests/test_adaptive.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+============================== 1 error in 0.22s ===============================
